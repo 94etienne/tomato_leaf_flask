@@ -1,0 +1,10 @@
+# Training artifact version recorded in model_config.json / Keras metadata.
+tensorflow==2.21.0
+keras==3.13.2
+Flask>=3.1,<4
+waitress>=3.0,<4
+numpy>=1.26,<3
+Pillow>=10.4
+torch>=2.6,<3
+transformers>=4.50,<5
+safetensors>=0.5
